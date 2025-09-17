@@ -1,0 +1,246 @@
+<!-- ...existing code... -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Diamond Bay Hotel — Landing Page</title>
+
+  <!-- Bootstrap CSS (v4.2) -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="hotel.css">
+  <meta name="theme-color" content="#071429">
+</head>
+  <body>
+  <!-- Flashcard Modal Popup -->
+  <div class="modal fade" id="flashcardModal" tabindex="-1" aria-labelledby="flashcardModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+  <div class="modal-content p-4 text-center">
+    <img src="https://imgs.search.brave.com/4diyFxfp4wlakucBHmplMclhe1160x3f5Ybx2cam2sU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kaWFt/b25kLmFuZ2VsZXNo/b3RlbHMubmV0L2Rh/dGEvUGljdHVyZXMv/MTkyMHgxMDgwdy83/NzM1Lzc3MzUzMC83/NzM1MzA1ODUvbWFu/aWxhLWRpYW1vbmQt/aG90ZWwtcGhpbGlw/cGluZXMtcGljdHVy/ZS0xLkpQRUc" alt="Welcome Image" />
+    <h5 id="flashcardModalLabel" class="mb-3">Welcome to Diamond Bay Hotel!</h5>
+    <p class="mb-4">Enjoy exclusive offers and a luxurious stay with us.</p>
+    <button type="button" class="btn btn-warning" data-dismiss="modal" id="flashcardCloseBtn">Continue to Site</button>
+  </div>
+    </div>
+  </div>
+
+  <!-- Banner Notification -->
+  <div id="promoBanner" class="promo-banner d-flex align-items-center justify-content-between">
+    <div class="promo-content d-flex align-items-center">
+      <img src="https://imgs.search.brave.com/LsuVxgZDTXgUsT13dskSyeRC4QjOLHjT-qTPlfllkgc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2RlLzE3/L2ZkL2RlMTdmZDAx/NWZlZmFmMzJkODJh/ZDgyNDFhYzM0Y2Q0/LmpwZw" alt="Promo" class="promo-image" />
+      <span class="promo-text ml-3">20% off this week! Book your stay now.</span>
+    </div>
+    <button class="btn btn-sm btn-close-banner" aria-label="Close banner">&times;</button>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-transparent fixed-top px-4">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Diamond Bay Hotel</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+  <ul class="navbar-nav ml-auto align-items-center">
+          <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#amenities">Amenities</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rooms">Rooms</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ml-3">
+            <button class="btn btn-outline-warning" id="bookNowBtn">Book Now</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO / LANDING -->
+  <header id="hero" class="hero d-flex align-items-center">
+    <div class="overlay"></div>
+    <!-- Image 1: Hero background - Ocean view bedroom (Image 1: Diamond Bay Ocean View Room) -->
+    <div class="container text-center text-white position-relative">
+  <h6 class="small-letter-spacing">LUXURY REDEFINED</h6>
+  <h1 class="display-1 hero-title fade-in-up">Elegance by the Bay</h1>
+  <div class="decor-line fade-in-up"></div>
+  <p class="lead hero-sub fade-in-up">Experience 4-star comfort with panoramic bay views, a rooftop pool, and dining crafted by award-winning chefs.</p>
+      <div class="d-flex justify-content-center mt-4">
+        <button class="btn btn-warning btn-lg mx-2" id="ctaBook" data-toggle="modal" data-target="#bookingModal">Book Now — Up to 50% OFF</button>
+        <a href="#amenities" class="btn btn-outline-light btn-lg mx-2">Explore Amenities</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- THREE-COLUMN AMENITIES -->
+  <section id="amenities" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Featured Amenities</h2>
+      <div class="decor-line"></div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm fade-in-up">
+            <!-- Image 3: Rooftop infinity pool (Image 3: Rooftop Infinity Pool) -->
+            <img src="https://tse2.mm.bing.net/th/id/OIP.5tqfYvXODqNoxJXWNw56igHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Rooftop Infinity Pool">
+            <div class="card-body">
+              <h5 class="card-title">Infinity Pool</h5>
+              <p class="card-text">Unwind in our resort-style swimming pool, complete with a cascading rock waterfall, poolside lounge chairs, and tropical landscaping. Guests can enjoy a refreshing dip, relax under the sun, or sip cocktails in a serene urban oasis surrounded by the city skyline.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm fade-in-up">
+            <!-- Image 4: Dining and buffet (Image 4: The Bay Dining Room) -->
+            <img src="https://b.zmtcdn.com/data/pictures/1/6300091/2db5715968167578dbb44bda516ae19e.jpg" class="card-img-top" alt="The Bay Dining Room">
+            <div class="card-body">
+              <h5 class="card-title">Elegant Lounge & Lobby</h5>
+              <p class="card-text">Experience comfort and sophistication in our stylish lounge, featuring plush seating, warm lighting, and garden views. Perfect for casual meetings, afternoon tea, or simply unwinding in a cozy yet refined atmosphere..</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm fade-in-up">
+            <!-- Image 5: Luxury room interior (Image 5: Deluxe Bay Room) -->
+            <img src="https://diamond.hotels-manila.com/data/Photos/OriginalPhoto/12778/1277857/1277857726/manila-diamond-hotel-philippines-photo-15.JPEG" class="card-img-top" alt="Deluxe Bay Room">
+            <div class="card-body">
+              <h5 class="card-title">Comfortable Rooms</h5>
+              <p class="card-text">Premium Guest Rooms
+Stay in style with our spacious guest rooms featuring plush bedding, contemporary interiors, and warm lighting. Each room is equipped with modern amenities, a work desk, and a cozy seating area by large bay windows for a perfect blend of relaxation and functionality.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROOMS / TWO-COLUMN EXAMPLE -->
+  <section id="rooms" class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <!-- Image 6: Suite interior (Image 6: Executive Suite Interior) -->
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=1000&auto=format&fit=crop" class="img-fluid rounded shadow" alt="Executive Suite Interior">
+        </div>
+        <div class="col-md-6 fade-in-up">
+          <h3>Rooms & Suites</h3>
+          <p>Choose from Deluxe, Executive, and Presidential Suites. All rooms include complimentary Wi-Fi, 24/7 room service, and scenic bay views.</p>
+          <ul>
+            <li>King or Twin bed options</li>
+            <li>In-room minibar and smart TV</li>
+            <li>Private balcony (select rooms)</li>
+          </ul>
+          <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Check Availability</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / FORM -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Contact & Reservation</h2>
+      <div class="decor-line"></div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <form id="contactForm" class="p-4 border rounded shadow-sm bg-white fade-in-up">
+            <div class="mb-3">
+              <label for="name" class="form-label">Full name</label>
+              <input type="text" id="name" class="form-control" required>
+            </div>
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" class="form-control" required>
+              </div>
+              <div class="col-md-6 mb-3">
+                <label for="phone" class="form-label">Phone</label>
+                <input type="tel" id="phone" class="form-control">
+              </div>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message / Request</label>
+              <textarea id="message" class="form-control" rows="4"></textarea>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <button type="submit" class="btn btn-warning">Send Inquiry</button>
+              <small class="text-muted">Or call us: +63 2 1234 5678</small>
+            </div>
+            <div id="formAlert" class="mt-3" style="display:none;"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TWO-COLUMN FOOTER -->
+  <footer class="py-4 bg-dark text-white">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <h5>Diamond Bay Hotel</h5>
+          <p class="mb-1">123 Bay Boulevard, Manila</p>
+          <p class="mb-0">Email: reservations@diamondbay.ph · Phone: +63 2 1234 5678</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <h6>Quick Links</h6>
+          <a class="text-white mr-3" href="#rooms">Rooms</a>
+          <a class="text-white mr-3" href="#amenities">Amenities</a>
+          <a class="text-white" href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="text-center small mt-3">© 2025 Diamond Bay Hotel</div>
+    </div>
+  </footer>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal fade" id="bookingModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+          <form id="bookingForm">
+          <div class="modal-header">
+            <h5 class="modal-title">Quick Booking</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+          </div>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label">Name</label>
+              <input type="text" id="bName" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" id="bEmail" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Check-in</label>
+              <input type="date" id="bCheckIn" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Nights</label>
+              <input type="number" id="bNights" class="form-control" min="1" value="1" required>
+            </div>
+            <div id="bookingMsg" class="text-success" style="display:none;">Booking request sent. We will contact you shortly.</div>
+          </div>
+          <div class="modal-footer">
+            <button type="submit" class="btn btn-warning">Send Request</button>
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- jQuery, Popper, Bootstrap 4.2 JS -->
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="hotel.js"></script>
+</body>
+</html>

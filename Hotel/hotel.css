@@ -1,0 +1,288 @@
+/* Hotel — Luxury theme CSS */
+
+:root{
+  --bg-dark:#071429; /* deep navy */
+  --accent:#d4a017; /* warm gold */
+  --muted:#9aa4b2;
+  --card-bg: rgba(255,255,255,0.03);
+  --glass: rgba(255,255,255,0.06);
+}
+
+/* Base */
+*{box-sizing:border-box}
+body{
+  font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color:#f4f6f8;
+  background: linear-gradient(180deg,#0b1230 0%, #061427 100%);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Navbar tweaks */
+.navbar{transition: background-color .35s ease, box-shadow .35s ease;}
+.navbar.scrolled{background:linear-gradient(90deg, rgba(7,20,41,0.95), rgba(9,28,50,0.95)); box-shadow:0 6px 18px rgba(2,6,23,0.6);}
+.navbar .navbar-brand{font-family:'Playfair Display', serif; font-size:1.25rem; color:var(--accent)!important}
+.navbar .nav-link{color:rgba(255,255,255,0.9); margin-left:.25rem}
+
+/* HERO */
+.hero{
+  min-height:92vh;
+  padding-top:88px;
+  position:relative;
+  display:flex;align-items:center;justify-content:center;
+  background-image: url('https://media-cdn.tripadvisor.com/media/photo-s/1d/30/3d/5c/diamond-hotel-philippines.jpg');
+  background-size:cover;background-position:center;
+}
+.hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg, rgba(6,18,36,0.65), rgba(4,9,22,0.55));backdrop-filter: blur(2px)}
+.hero .container{position:relative;z-index:2}
+.hero .small-letter-spacing{color:var(--muted);font-weight:600}
+.hero-title{font-family:'Playfair Display', serif;color:#fff;margin:.5rem 0 0;font-weight:800;letter-spacing:.6px;text-shadow:0 10px 30px rgba(2,6,23,0.7)}
+.hero-sub{color:rgba(255,255,255,0.9);max-width:720px;margin:0 auto}
+.hero-logo{width:110px;position:absolute;top:36px;left:36px;border-radius:10px;box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+
+/* CTA buttons */
+.btn-warning{background:var(--accent);border-color:transparent;color:#071429}
+.btn-warning:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(212,160,23,0.14)}
+.btn-outline-light{border-color:rgba(255,255,255,0.18);color:rgba(255,255,255,0.95)}
+
+/* Cards */
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:0;overflow:hidden;transition:transform .35s ease,box-shadow .35s ease}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 50px rgba(3,9,24,0.6)}
+.card-img-top{height:240px;object-fit:cover}
+.card-body h5{font-weight:700;color:#fff}
+.card-body p{color:var(--muted)}
+
+/* Rooms section */
+#rooms{color:#0f1724}
+.bg-light{background:linear-gradient(180deg,#fbfbfc,#f5f7fa)}
+.img-fluid.rounded{border-radius:12px}
+
+/* Contact form */
+#contactForm {
+  max-width: 400px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(14px);
+  border-radius: 16px;
+  box-shadow: none;
+  color: #fff;
+  padding: 2rem 3rem;
+  text-align: center;
+}
+
+#contactForm .form-control {
+  border-radius: 8px;
+  background-color: #1a1f3a;
+  color: #f4f6f8;
+  border: 1px solid #444a6d;
+  padding: 0.6rem 1rem;
+}
+
+#contactForm .form-control::placeholder {
+  color: #a0a8c0;
+  opacity: 1;
+}
+
+#contactForm label {
+  color: #a0a8c0;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+
+#contactForm button[type="submit"] {
+  background-color: #d4a017;
+  color: #071429;
+  font-weight: 600;
+  padding: 0.6rem 1.8rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#contactForm button[type="submit"]:hover {
+  background-color: #b38f0f;
+}
+
+/* Footer */
+footer{background:linear-gradient(90deg,#051025,#041222);color:rgba(255,255,255,0.9)}
+footer a{color:rgba(255,255,255,0.9);text-decoration:none}
+
+/* Utility & micro-interactions */
+.shadow-sm{box-shadow:0 6px 18px rgba(2,6,23,0.35)!important}
+
+/* Hover image zoom for amenity images */
+.card .card-img-top{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.card:hover .card-img-top{transform:scale(1.08)}
+
+/* Modal adjustments */
+.modal-content {
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(14px);
+  box-shadow: none;
+  color: #fff;
+  padding: 2rem 3rem;
+  max-width: 400px;
+  margin: auto;
+  text-align: center;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.modal-content:hover {
+  transform: scale(1.03);
+  box-shadow: none;
+}
+.modal-content h5 {
+  font-weight: 700;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #fff;
+  text-shadow: none;
+}
+.modal-content p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  color: #fff;
+  text-shadow: none;
+}
+.modal-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  box-shadow: none;
+}
+.modal-content .btn-warning {
+  background: #d4a017;
+  border: none;
+  font-weight: 600;
+  padding: 0.6rem 1.8rem;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  box-shadow: none;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+.modal-content .btn-warning:hover {
+  background: #ffd54f;
+  box-shadow: 0 6px 18px rgba(212, 160, 23, 0.7);
+  color: #071429;
+}
+
+/* Focus & accessibility */
+:focus{outline:3px solid rgba(212,160,23,0.18);outline-offset:3px}
+
+/* Responsive tweaks */
+@media (max-width:991px){
+  .hero-title{font-size:2.4rem}
+  .hero-logo{display:none}
+  .card-img-top{height:200px}
+}
+@media (max-width:576px){
+  .hero{padding-top:72px;min-height:72vh}
+  .display-1{font-size:2.2rem}
+  .card-img-top{height:160px}
+}
+
+/* Entrance animations */
+.fade-in-up{opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s ease}
+.fade-in-up.show{opacity:1;transform:none}
+
+/* Subtle decorative element */
+.decor-line{height:2px;width:60px;background:linear-gradient(90deg,var(--accent),rgba(212,160,23,0.25));border-radius:2px;margin:10px auto}
+
+/* Banner Notification Styles */
+.promo-banner {
+  position: fixed;
+  top: 56px; /* below navbar */
+  left: 0;
+  width: 100%;
+  background-color: #d4a017;
+  color: #071429;
+  padding: 8px 16px;
+  z-index: 1100;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  font-weight: 600;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.promo-content {
+  display: flex;
+  align-items: center;
+}
+
+.promo-image {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.promo-text {
+  font-size: 1rem;
+}
+
+.btn-close-banner {
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  color: #071429;
+  cursor: pointer;
+  padding: 0 8px;
+  line-height: 1;
+}
+
+/* Flashcard Modal Styles */
+#flashcardModal .modal-content {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(14px);
+  border-radius: 16px;
+  box-shadow: none;
+  color: #fff;
+  padding: 2rem 3rem;
+  max-width: 400px;
+  margin: auto;
+  text-align: center;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#flashcardModal .modal-content:hover {
+  transform: scale(1.03);
+  box-shadow: none;
+}
+#flashcardModal .modal-content h5 {
+  font-weight: 700;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #fff;
+  text-shadow: none;
+}
+#flashcardModal .modal-content p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  color: #fff;
+  text-shadow: none;
+}
+#flashcardModal .modal-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  box-shadow: none;
+}
+#flashcardModal .btn-warning {
+  background: #d4a017;
+  border: none;
+  font-weight: 600;
+  padding: 0.6rem 1.8rem;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  box-shadow: none;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+#flashcardModal .btn-warning:hover {
+  background: #ffd54f;
+  box-shadow: 0 6px 18px rgba(212, 160, 23, 0.7);
+  color: #071429;
+}
